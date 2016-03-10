@@ -3,7 +3,7 @@ Okay, first of all plugins **needs** to be compiled to shared library(.so, .dll)
 ```
 g++ -shared -fPIC TestPlugin.cpp -o ../TestPlugin.so ../../hydround.so
 ```
-Also, if you want use raknet, compile with libraknet.so. I recommend to use makefile:
+I recommend to use makefile:
 ```
 all:
 	@g++ -shared -fPIC TestPlugin.cpp -o ../TestPlugin.so ../../hydround.so
